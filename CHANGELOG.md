@@ -10,7 +10,7 @@ This file is the source of truth for 4.0.0 and later: record every release entry
 
 ## [Unreleased]
 
-Uses Phileas 4.6.0.
+Uses Phileas 4.7.0.
 
 ### Added
 
